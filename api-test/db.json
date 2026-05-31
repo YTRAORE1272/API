@@ -1,0 +1,31 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "numero": "PAT-001",
+      "nom": "Dupont Jean",
+      "adresse": "12 rue de Paris, 75001 Paris",
+      "telephone": "0601020304",
+      "antecedents": "Hypertension, diabète",
+      "createAt": "2026-05-31"
+    },
+    {
+      "id": 2,
+      "numero": "PAT-002",
+      "nom": "Martin Claire",
+      "adresse": "8 avenue Victor Hugo, 69002 Lyon",
+      "telephone": "0611223344",
+      "antecedents": "Asthme",
+      "createAt": "2026-05-30"
+    },
+    {
+      "id": 3,
+      "numero": "PAT-003",
+      "nom": "Nguyen Paul",
+      "adresse": "5 rue des Lilas, 31000 Toulouse",
+      "telephone": "0622334455",
+      "antecedents": "Aucun",
+      "createAt": "2026-05-29"
+    }
+  ]
+}

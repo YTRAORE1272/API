@@ -1,0 +1,27 @@
+### Liste tous les patients
+GET http://localhost:10000/patient
+Accept: application/json
+
+### Recherche de patients par nom
+GET http://localhost:10000/patient?nom=Jean
+Accept: application/json
+
+### Récupère un patient par ID
+GET http://localhost:10000/patient/1
+Accept: application/json
+
+### Création d'un patient
+POST http://localhost:10000/patient
+Content-Type: application/json
+
+{
+	"numero": "PAT-004",
+	"nom": "Durand Alice",
+	"adresse": "10 rue des Fleurs, 75010 Paris",
+	"telephone": "0677889900",
+	"antecedents": "Allergie"
+}
+
+### Liste des demandes de rendez-vous pour un patient
+GET http://localhost:10000/demande-rendezvous/patient/1
+Accept: application/json
